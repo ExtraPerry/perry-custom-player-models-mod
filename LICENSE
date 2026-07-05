@@ -1,0 +1,44 @@
+Perry Custom Player Models Mod License
+Copyright (c) 2026 ExtraPerry
+
+Permission is granted to use, study, and modify this mod for your own personal
+use, subject to the terms below.
+
+1. Character assets
+
+   The character graphics, sprites, icons, animations, and other visual assets
+   included in this mod (the "Character Assets") are the personal work of
+   ExtraPerry and are not licensed for public redistribution.
+
+   You may not publicly redistribute, republish, or otherwise make the Character
+   Assets available to others, whether on their own or as part of another
+   distribution without ExtraPerry's permission.
+
+2. Modified redistributions
+
+   If you publicly redistribute a modified version of this mod, you must:
+
+   - Release it under your own name or project identity;
+   - Retain the original credits to ExtraPerry;
+   - Replace the Character Assets with your own original characters instead of
+     mine.
+
+   You may reuse the mod's code and structure as a basis for your own work, but
+   the resulting public release must not include my Character Assets.
+
+3. Overrides by other mods
+
+   It is permitted for another mod to modify or override this mod during mod
+   load-up, provided that such use complies with the restrictions above regarding
+   public redistribution of my Character Assets. As such usage of my assets would
+   be permitted as they stay bundled within my original package.
+
+4. No warranty
+
+   This mod is provided "as is", without warranty of any kind, express or
+   implied, including but not limited to the warranties of merchantability,
+   fitness for a particular purpose, and noninfringement. In no event shall
+   ExtraPerry be liable for any claim, damages, or other liability arising
+   from the use of this mod.
+
+For a summary of these terms, see the "License & Usage" section in README.md.

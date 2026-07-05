@@ -1,0 +1,2 @@
+CharModHelper.check_my_prototypes(PERRY_CPM.protos.perry_holo_wicker)
+CharModHelper.check_my_prototypes(PERRY_CPM.protos.perry_holo_avali)

@@ -1,0 +1,14 @@
+{
+  "name": "perry-custom-player-models-mod",
+  "version": "0.1.0",
+  "title": "Perry Custom Player Models",
+  "author": "ExtraPerry",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base >= 2.0",
+    "? space-age",
+    "CharacterModHelper",
+    "? minime"
+  ],
+  "description": "A player model mod containing characters for myself and some friends.\n\nCurrently there are the following characters :\n- Perry Holo Wickerbeast\n- Perry Holo Avali"
+}
