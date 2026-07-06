@@ -54,6 +54,8 @@ provides debugging, JSON/locale validation, and Factorio-specific language serve
 The workspace already ships a `.vscode/settings.json` that wires the Lua language server up to the Factorio
 type definitions bundled with the Factorio Modding Tool Kit.
 
+For assembling sprite there is [sprite_sheet_maker](https://www.finalparsec.com/tools/sprite_sheet_maker).
+
 ### Project structure
 
 

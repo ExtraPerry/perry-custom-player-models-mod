@@ -13,6 +13,13 @@ local animation_sets = {
     }
 }
 
+--* No armor. [1]
 skin_animations[1].idle = animation_sets.level1.idle
+
+--* Heavy armor / Modular armor. [2]
+
+--* Power armor / Power armor mk-2. [3]
+
+--* Mech armor. [1] (Space-Age)
 
 return skin_animations

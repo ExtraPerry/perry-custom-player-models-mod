@@ -5,10 +5,10 @@
   "author": "ExtraPerry",
   "factorio_version": "2.0",
   "dependencies": [
-    "base >= 2.0",
-    "? space-age",
-    "CharacterModHelper",
-    "? minime"
+    "base >= 2.0.0",
+    "? space-age >= 2.0.0",
+    "CharacterModHelper >= 2.0.7",
+    "+ minime >= 2.0.19"
   ],
   "description": "A player model mod containing characters for myself and some friends.\n\nCurrently there are the following characters :\n- Perry Holo Wickerbeast\n- Perry Holo Avali"
 }
