@@ -1,5 +1,10 @@
 # Perry Holo Wicker blender settings
 
+## Animations ([Mixamo](https://www.mixamo.com/))
+
+- idle : Happy Idle
+- running : Slow Run
+
 ## Color Texture
 
 - width : 256px
