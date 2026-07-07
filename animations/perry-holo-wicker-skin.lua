@@ -32,7 +32,7 @@ local animation_sets = {
                     width = 256,
                     height = 256,
                     shift = util.by_pixel(0, -18),
-                    scale = 0.425,
+                    scale = 0.325,
                     frame_count = 18,
                     direction_count = 8,
                     animation_speed = 6/18,
@@ -43,7 +43,7 @@ local animation_sets = {
                     width = 256,
                     height = 192,
                     shift = util.by_pixel(16, -18 + 16), --? + 16 because (256 - 192) / 2 = 16 pixel difference.
-                    scale = 0.425,
+                    scale = 0.325,
                     frame_count = 18,
                     direction_count = 8,
                     animation_speed = 6/18,
