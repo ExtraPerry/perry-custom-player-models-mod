@@ -42,7 +42,7 @@ local animation_sets = {
                     filename = PERRY_CPM.IMG_PATH.PERRY_HOLO_WICKER .. "/running-shadow.png",
                     width = 256,
                     height = 192,
-                    shift = util.by_pixel(0, 12 + -18),
+                    shift = util.by_pixel(16, -18 + 16), --? + 16 because (256 - 192) / 2 = 16 pixel difference.
                     scale = 0.425,
                     frame_count = 18,
                     direction_count = 8,

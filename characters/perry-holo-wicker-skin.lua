@@ -1,4 +1,6 @@
 local prototype = {}
+
+--* Define Prototype Names
 prototype.character = { name = "perry-holo-wicker-skin" }
 prototype.corpse = { name = prototype.character.name .. "-corpse" }
 
