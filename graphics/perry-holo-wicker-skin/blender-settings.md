@@ -11,6 +11,10 @@
 - idle : Happy Idle
 - running : Slow Run (18 frames)
 
+## Custom Made Animations
+
+- frame count : 22
+
 ## Environment
 
 - source : [Resting Place](https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/resting_place.jpg)

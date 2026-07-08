@@ -15,13 +15,6 @@ prototype.character.icons = { {
   --icon_mipmaps = 1,
   icon_size = 64
 } }
-prototype.character.light = {
-  type = "basic",
-  color = { r = 1, g = 0.5, b = 0 },
-  intensity = 0.75,
-  minimum_darkness = 0.3,
-  size = 42
-}
 prototype.character.animations = require("animations." .. prototype.character.name)
 prototype.character.character_corpse = prototype.corpse.name
 prototype.character.fast_replaceable_group = "character"
