@@ -9,7 +9,7 @@ PERRY_CPM.IMG_PATH = {
 
 PERRY_CPM.protos = {}
 PERRY_CPM.protos.perry_holo_wicker = require("characters.perry-holo-wicker-skin")
-PERRY_CPM.protos.perry_holo_avali = require("characters.perry-holo-avali-skin")
 
-CharModHelper.create_prototypes(PERRY_CPM.protos.perry_holo_wicker)
-CharModHelper.create_prototypes(PERRY_CPM.protos.perry_holo_avali)
+for _, proto in pairs(PERRY_CPM.protos) do
+  CharModHelper.create_prototypes(proto)
+end

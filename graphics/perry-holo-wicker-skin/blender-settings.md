@@ -9,11 +9,8 @@
 ## Animations ([Mixamo](https://www.mixamo.com/))
 
 - idle : Happy Idle
-- running : Slow Run (18 frames)
-
-## Custom Made Animations
-
-- frame count : 22
+- running : Slow Run
+- idle with gun : Idle (Armed police guy)
 
 ## Environment
 
