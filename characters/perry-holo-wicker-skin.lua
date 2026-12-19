@@ -30,10 +30,10 @@ prototype.corpse.icons = { {
 prototype.corpse.pictures = {
   layers = {
     {
-      filename = PERRY_CPM.IMG_PATH.NOT_FOUND .. "/corpse.png",
+      filename = PERRY_CPM.IMG_PATH.PERRY_HOLO_WICKER .. "/icon.png",
       frame_count = 1,
-      width = 216,
-      height = 264,
+      width = 128,
+      height = 128,
       scale = 1
     }
   }

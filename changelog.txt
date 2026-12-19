@@ -1,0 +1,7 @@
+Version: 0.1.0
+Date: 2026/08/10 (YYYY/MM/DD)
+  Uploaded by:
+    - ExtraPerry
+
+  Info:
+    - Initial Beta Release with incomplete animation sets where if missing they will default to the base factorio engineer.

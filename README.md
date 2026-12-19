@@ -11,7 +11,6 @@ matching corpse) so the models can be selected in-game.
 ### Included characters
 
 - **Perry Holo Wicker** — A synth-wicker hybrid.
-- **Perry Holo Avali** — A synth-avali hybrid.
 
 ### Requirements
 
@@ -50,9 +49,6 @@ It is recommended to use the following VS Code extensions while working on this 
 provides Lua diagnostics, autocompletion, and type checking.
 - [Factorio Modding Tool Kit (](https://marketplace.visualstudio.com/items?itemName=justarandomgeek.factoriomod-debug)`justarandomgeek.factoriomod-debug`[)](https://marketplace.visualstudio.com/items?itemName=justarandomgeek.factoriomod-debug) —
 provides debugging, JSON/locale validation, and Factorio-specific language server support.
-
-The workspace already ships a `.vscode/settings.json` that wires the Lua language server up to the Factorio
-type definitions bundled with the Factorio Modding Tool Kit.
 
 For assembling sprite there is [sprite_sheet_maker](https://www.finalparsec.com/tools/sprite_sheet_maker).
 
