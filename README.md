@@ -14,7 +14,7 @@ matching corpse) so the models can be selected in-game.
 
 ### Requirements
 
-- Factorio `2.0` or later (`base >= 2.0`)
+- Factorio `2.1` or later (`base >= 2.0`)
 - [CharacterModHelper](https://mods.factorio.com/mod/CharacterModHelper) (required)
 
 

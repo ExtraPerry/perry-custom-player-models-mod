@@ -5,3 +5,19 @@ Date: 2026/08/10 (YYYY/MM/DD)
 
   Info:
     - Initial Beta Release with incomplete animation sets where if missing they will default to the base factorio engineer.
+
+Version: 0.1.1
+Date: 2026/08/10
+  Uploaded by:
+    - ExtraPerry
+
+  Info:
+    - Updated to Factorio version 2.1.
+
+Version: 0.1.2
+Date: 2026/12/19
+  Uploaded by:
+    - ExtraPerry
+
+  Info:
+    - Removed Avali model for now to focus more on Wicker model while refactoring some code without changing any functionality.

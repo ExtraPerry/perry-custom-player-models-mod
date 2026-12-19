@@ -32,8 +32,8 @@ prototype.corpse.pictures = {
     {
       filename = PERRY_CPM.IMG_PATH.PERRY_HOLO_WICKER .. "/icon.png",
       frame_count = 1,
-      width = 128,
-      height = 128,
+      width = 64,
+      height = 64,
       scale = 1
     }
   }
