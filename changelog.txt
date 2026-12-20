@@ -21,3 +21,11 @@ Date: 2026/12/19
 
   Info:
     - Removed Avali model for now to focus more on Wicker model while refactoring some code without changing any functionality.
+
+Version: 0.1.3
+Date: 2026/12/19
+  Uploaded by:
+    - ExtraPerry
+
+  Info:
+    - Fixed scale issue with sprite being nearly 2x times bigger than it should be :'D.
