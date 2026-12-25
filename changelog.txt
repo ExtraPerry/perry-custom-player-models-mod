@@ -29,3 +29,11 @@ Date: 2026/12/19
 
   Info:
     - Fixed scale issue with sprite being nearly 2x times bigger than it should be :'D.
+
+Version: 0.1.4
+Date: 2026/12/19
+  Uploaded by:
+    - ExtraPerry
+
+  Info:
+    - Reverted scaling issue "fix" from v0.1.3.

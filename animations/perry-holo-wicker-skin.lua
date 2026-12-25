@@ -4,11 +4,11 @@
 local skin_animations = table.deepcopy(data.raw["character"]["character"].animations)
 
 --* Global Skin Parameters.
-local skin_base_scale = 0.30
+local skin_base_scale = 0.45
 local skin_base_shift_x = 0
-local skin_base_shift_y = -15
-local skin_shadow_base_shift_x = 10
-local skin_shadow_base_shift_y = 14
+local skin_base_shift_y = -18
+local skin_shadow_base_shift_x = 12
+local skin_shadow_base_shift_y = 24
 
 --* Skin Animation Sets
 local animation_sets = {
